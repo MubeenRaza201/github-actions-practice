@@ -7,16 +7,19 @@ jobs:
       - name: Clone the code
         run: echo 'code is cloning'
   build:
+    needs: [code]
     runs-on: ubuntu-latest
     steps:
       - name: Build using Dockor
         run: echo 'Building Using Dockor'
   test:
+    needs: [build]
     runs-on: ubuntu-latest
     steps:
       - name: Running Test Case
         run: echo 'Testing the app'
   deploy:
+    needs: [build,test]
     runs-on: ubuntu-latest
     steps:
       - name: Deploying on the Machine
