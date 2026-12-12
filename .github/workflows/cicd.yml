@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Build using Dockor
-        run: echo'Building Using Dockor'
+        run: echo 'Building Using Dockor'
   test:
     runs-on: ubuntu-latest
     steps:
