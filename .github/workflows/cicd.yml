@@ -1,0 +1,23 @@
+name: CICD Pipeline
+on: workflow_dispatch
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone the code
+        run: echo 'code is cloning'
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build using Dockor
+        run: echo'Building Using Dockor'
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Running Test Case
+        run: echo 'Testing the app'
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploying on the Machine
+        run: echo 'Deploying the code'
